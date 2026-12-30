@@ -123,12 +123,10 @@
 ---
 
 ### 🏆 GitHub Trophies  
-
 <p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Khushi-yadav8757&theme=tokyonight&no-frame=true"/>
-
+  <img src="https://github-profile-trophy.vercel.app/?username=Khushi-yadav8757&theme=discord&no-frame=true&margin-w=8" alt="GitHub Trophies"/>
 </p>
+
 
 ---
 
